@@ -1,0 +1,12 @@
+[
+    {
+          "relation": ["delegate_permission/common.handle_all_urls"],
+          "target": {
+                  "namespace": "android_app",
+                  "package_name": "com.serhiigad.postscript",
+                  "sha256_cert_fingerprints": [
+                            "5A:53:11:8A:6B:F2:88:88:34:9F:B1:F1:EA:D0:A8:EF:2E:8D:24:1E:0A:19:C2:FB:86:74:E3:4C:84:B8:5A:31"
+                  ]
+          }
+    }
+]
